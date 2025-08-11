@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آپ کی ذاتی ویب سائٹ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+        body {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            direction: rtl;
+        }
+        .container {
+            max-width: 1200px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600 mb-2 sm:mb-0">آپ کا نام</a>
+            <nav class="space-x-4 space-x-reverse">
+                <a href="#about" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">میرے بارے میں</a>
+                <a href="#blog" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">بلاگ</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 font-semibold transition-colors duration-300">رابطہ کریں</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+        <!-- About Me Section -->
+        <section id="about" class="bg-white p-6 md:p-10 rounded-xl shadow-lg mb-8 md:mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-600 mb-6">میرے بارے میں</h2>
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+                <div class="flex-shrink-0 w-48 h-48 rounded-full overflow-hidden border-4 border-blue-200 shadow-md">
+                    <img src="https://placehold.co/400x400/94a3b8/0f172a?text=آپ کی تصویر" alt="آپ کی تصویر" class="w-full h-full object-cover">
+                </div>
+                <div class="text-lg text-gray-700 leading-relaxed text-right">
+                    <p class="mb-4">
+                        السلام علیکم! میرا نام [آپ کا نام] ہے۔ میں 13 سال کا ہوں اور مجھے نئی چیزیں سیکھنے کا شوق ہے۔ خاص طور پر مجھے ٹیکنالوجی اور کاروبار میں بہت دلچسپی ہے۔ میں نے یہ ویب سائٹ اس لیے بنائی ہے تاکہ اپنے خیالات اور سیکھے ہوئے تجربات آپ کے ساتھ شیئر کر سکوں۔
+                    </p>
+                    <p>
+                        میرا خواب ہے کہ میں ایک کامیاب کاروبار شروع کروں اور اس کے لیے میں دن رات محنت کر رہا ہوں۔ میں امید کرتا ہوں کہ آپ کو میرا کام پسند آئے گا۔
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section (Can be used for projects as well) -->
+        <section id="blog" class="bg-white p-6 md:p-10 rounded-xl shadow-lg mb-8 md:mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-600 mb-6">بلاگ کی پوسٹس</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Post 1 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-2">میری پہلی پوسٹ</h3>
+                    <p class="text-sm text-gray-500 mb-4">تاریخ: 11 اگست 2025</p>
+                    <p class="text-gray-700 mb-4">
+                        یہ میری پہلی بلاگ پوسٹ ہے۔ اس میں میں نے اپنے بلاگ کا مقصد بیان کیا ہے۔
+                    </p>
+                    <a href="#" class="text-blue-600 hover:underline font-semibold">پوری پوسٹ پڑھیں &rarr;</a>
+                </div>
+                <!-- Post 2 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-2">ایک نیا کاروباری آئیڈیا</h3>
+                    <p class="text-sm text-gray-500 mb-4">تاریخ: 12 اگست 2025</p>
+                    <p class="text-gray-700 mb-4">
+                        اس پوسٹ میں، میں نے ایک کاروباری آئیڈیا کے بارے میں بتایا ہے جو میں نے سوچا ہے۔
+                    </p>
+                    <a href="#" class="text-blue-600 hover:underline font-semibold">پوری پوسٹ پڑھیں &rarr;</a>
+                </div>
+                <!-- Post 3 -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <h3 class="text-xl font-bold mb-2">کروم بک کا بہترین استعمال</h3>
+                    <p class="text-sm text-gray-500 mb-4">تاریخ: 13 اگست 2025</p>
+                    <p class="text-gray-700 mb-4">
+                        میں نے کروم بک کو کیسے کاروبار کے لیے استعمال کیا، اس پر اپنا تجربہ شیئر کیا ہے۔
+                    </p>
+                    <a href="#" class="text-blue-600 hover:underline font-semibold">پوری پوسٹ پڑھیں &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white p-6 md:p-10 rounded-xl shadow-lg">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-600 mb-6">رابطہ کریں</h2>
+            <p class="text-center text-lg text-gray-700 mb-6">
+                اگر آپ کو کوئی سوال پوچھنا ہو یا مشورہ دینا ہو تو آپ مجھ سے یہاں رابطہ کر سکتے ہیں۔
+            </p>
+            <form class="max-w-xl mx-auto space-y-4">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">آپ کا نام</label>
+                    <input type="text" id="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">آپ کا ای میل</label>
+                    <input type="email" id="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700">آپ کا پیغام</label>
+                    <textarea id="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500"></textarea>
+                </div>
+                <div class="flex justify-center">
+                    <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors duration-300">پیغام بھیجیں</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-gray-300 text-center py-4 mt-12">
+        <p>&copy; 2025 آپ کا نام۔ تمام حقوق محفوظ ہیں۔</p>
+    </footer>
+</body>
+</html>
